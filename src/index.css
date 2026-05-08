@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+
+:root {
+  --text: #2f4a54;
+  --text-strong: #102f38;
+  --panel-bg: #f4fafb;
+  --panel-border: #c7dde2;
+  font: 16px/1.48 Manrope, 'Segoe UI', sans-serif;
+  color: var(--text);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(16, 95, 114, 0.2), transparent 35%),
+    radial-gradient(circle at 100% 25%, rgba(231, 148, 64, 0.18), transparent 30%),
+    linear-gradient(160deg, #e9f3f6 0%, #f6fafc 40%, #f9f5ed 100%);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Space Grotesk', Manrope, sans-serif;
+  color: var(--text-strong);
+}
+
+p {
+  margin: 0;
+}
